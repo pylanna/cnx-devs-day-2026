@@ -2,6 +2,10 @@
 
 Related event: [CNX Devs Day 2026](https://luma.com/a63eb8j0) — A PyLanna community event in Chiang Mai featuring this slide deck collection.
 
+## Group Photo
+
+![CNX Devs Day 2026 group photo](./group-photos/group-photos.jpg)
+
 - [01 - Not Only AI](./slides/01-Not-Only-AI_Tananut-Panyagosa_CNX-Devs-Day-2026.pdf) — Explores how AI fits beyond the model itself, including practical considerations for real-world development.
 
 - [02 - Designing a Database for an AI Memory Layer](./slides/02-Designing%20DB%20for%20AI%20Memory%20Layer.pdf) — Covers database design patterns for storing and retrieving memory in AI applications.
